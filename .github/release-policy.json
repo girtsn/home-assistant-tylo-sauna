@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "domain": "tylo_sauna",
+  "default_branch": "main",
+  "trigger": "workflow_run",
+  "validation_workflow": ".github/workflows/validate.yml",
+  "notes": "RELEASE_NOTES_{version}.md"
+}
