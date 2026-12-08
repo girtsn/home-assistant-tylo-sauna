@@ -1,5 +1,9 @@
 # Tylo Sauna – Home Assistant Custom Integration
 
+Current source and published versions: [GitHub Releases](https://github.com/girtsn/home-assistant-tylo-sauna/releases). Earlier version headings below are historical. See [development and release governance](docs/development.md); a merge/publication does not establish installation or live verification.
+
+The 0.5.12 metadata/governance candidate is blocked on upstream licence provenance. Required HACS checks must pass before a new release. Existing published releases are not retagged.
+
 Local (LAN) Home Assistant integration for **Tylo Elite / Elite WiFi** controllers.
 
 > ⚠️ **Unofficial.** This integration is based on reverse-engineering of the controller’s local UDP protocol.
@@ -198,7 +202,7 @@ Alternative (advanced): manually clean up old entities in the entity registry in
 1. Bump `custom_components/tylo_sauna/manifest.json` `"version"` (use semantic versioning).
 2. Update `CHANGELOG.md`.
 3. Create and push a tag `vX.Y.Z` (for example `v0.3.3`).
-4. GitHub Actions will publish a GitHub Release with `tylo_sauna.zip` attached.
+4. After the required canonical checks pass on current main, GitHub Actions publishes the matching source-based HACS release. This fork does not require an attached tylo_sauna.zip; see docs/development.md for exact qualification and current blockers.
    HACS will then detect the new version and offer an update.
 
 ---

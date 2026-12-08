@@ -65,3 +65,19 @@ jobs:
         run: node tests/test_date_range_locale.cjs
       - name: Test versioned sauna frontend loader
         run: node tests/test_frontend_loader.cjs
+
+  hassfest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: home-assistant/actions/hassfest@master
+  hacs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: hacs/action@main
+        with:
+          category: integration
+          # Only repository administration metadata is deferred to hub issue #3.
+          # Licence/manifest/brand checks remain active.
+          ignore: topics issues
